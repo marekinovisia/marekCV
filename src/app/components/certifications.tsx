@@ -31,7 +31,6 @@ export function Certifications({
         {certifications.map((certification) => (
           <li key={certification}>
             <Badge
-              variant="secondary"
               className="print:text-[10px]"
               aria-label={`Certification: ${certification}`}
             >

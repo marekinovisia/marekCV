@@ -29,7 +29,6 @@ export function Languages({ languages, className }: LanguagesProps) {
             </span>
             {group.items.map((language) => (
               <Badge
-                variant="secondary"
                 key={language}
                 className="print:text-[10px]"
                 aria-label={`${group.level}: ${language}`}
