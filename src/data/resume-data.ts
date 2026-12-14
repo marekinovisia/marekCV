@@ -165,6 +165,7 @@ export const RESUME_DATA: ResumeData = {
     "SQL",
     "Data models",
     "Product management",
+    "Process mapping",
     "n8n",
     "Power BI",
   ],
