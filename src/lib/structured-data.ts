@@ -82,7 +82,7 @@ export function generateResumeStructuredData() {
     mainEntity: person,
     about: person,
     name: `${RESUME_DATA.name} - Professional Resume`,
-    description: `Professional resume and portfolio of ${RESUME_DATA.name}, ${RESUME_DATA.about}`,
+    description: `Professional CV of ${RESUME_DATA.name}, ${RESUME_DATA.about}`,
     url: RESUME_DATA.personalWebsiteUrl,
   };
 }

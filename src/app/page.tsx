@@ -11,10 +11,10 @@ import { Summary } from "./components/summary";
 import { WorkExperience } from "./components/work-experience";
 
 export const metadata: Metadata = {
-  title: `${RESUME_DATA.name} - Resume`,
+  title: `${RESUME_DATA.name} CV`,
   description: RESUME_DATA.about,
   openGraph: {
-    title: `${RESUME_DATA.name} - Resume`,
+    title: `${RESUME_DATA.name} CV`,
     description: RESUME_DATA.socialDescription,
     type: "profile",
     locale: "en_US",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: `${RESUME_DATA.name} - Resume`,
+    title: `${RESUME_DATA.name} CV`,
     description: RESUME_DATA.socialDescription,
     images: [RESUME_DATA.avatarUrl],
   },
