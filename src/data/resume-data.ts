@@ -140,7 +140,7 @@ export const RESUME_DATA: ResumeData = {
     "CISA (Certified Information Systems Auditor)",
     "ISO/IEC 27000",
     "Lean Six Sigma Green Belt",
-    "Agile SAFe Practitioner",
+    "SAFe Practitioner",
     "BPMN Foundation",
     "Design Thinking by Google",
   ],
