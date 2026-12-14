@@ -53,14 +53,14 @@ export const RESUME_DATA: ResumeData = {
       start: "Mar 2025",
       end: null,
       description:
-        "Lead process innovation for ERC: an AI-enabled application portfolio, process redesign, the data platform and AI adoption.",
+        "Process innovation for ERC: applications, processes, data and AI adoption.",
       highlights: [
         "Own the product roadmap for a portfolio of AI-enabled compliance, audit and reporting applications, with governance, traceability and human oversight built in; lead a team of IT Operations specialists.",
         "Lead the redesign of core HSE processes and the selection of a new platform through an RFP, steered by a cross-functional leadership team: strategy sessions, discovery with subject-matter experts, prioritization, processes and user stories.",
-        "Lead the extraction of ERC data into a Databricks data lake: extraction design, table linking, integration patterns and logging, so new AI tools plug into clean data that survives vendor changes.",
+        "Lead the extraction of ERC data into a Databricks data lake: extraction design, table linking, integration patterns and logging, so new AI tools plug into clean, vendor-independent data.",
         "Co-lead Claude Cowork training for ERC staff with the Academy team: skills ready on day one, training sessions and change management.",
         "Designed and prototyped the Audit AI Assistant for HSE audits (AWS Bedrock, RAG).",
-        "Own the HSE Power BI dashboards that site and central leadership use to track performance against targets.",
+        "Own the HSE Power BI dashboards that site and central leadership use to track targets.",
       ],
     },
     {
@@ -73,11 +73,11 @@ export const RESUME_DATA: ResumeData = {
       description:
         "AI automation agency: AI strategy, company brains and the skills that run clients' key processes.",
       highlights: [
-        "Set AI strategy for client companies and build their company brain, plus change management and training.",
+        "Set clients' AI strategy and build their company brain, plus change management and training.",
         "Designed the company-brain method on GitHub or Google Drive: one sourced home for a company's knowledge, so AI gives answers people can trust, new hires ramp up faster and know-how stays when people leave.",
         "Built a playbook of 19 Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), 11 built and in testing, so each client rollout starts from ready-made assets, not a blank page.",
         "Run the agency on its own stack: ~70% of recurring work is AI-automated, including client sales automation (lead generation, outreach and qualification on n8n and Claude).",
-        "Branding & marketing strategy, content, web design and social media for Prague hospitality venues.",
+        "Branding, content, web design and social media for Prague hospitality venues.",
       ],
     },
     {
