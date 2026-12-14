@@ -115,7 +115,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
       </CardHeader>
 
       <CardContent>
-        <div className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[12px] text-pretty">
+        <div className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[13px] text-pretty">
           {description}
           {highlights && highlights.length > 0 && (
             <ul className="list-inside list-disc">
