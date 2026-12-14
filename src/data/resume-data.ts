@@ -38,7 +38,7 @@ export const RESUME_DATA: ResumeData = {
       link: "https://www.novartis.com",
       badges: ["AI Transformation", "Process Redesign", "Databricks", "Change Mgmt."],
       title: "Associate Director, ERC Process Innovation",
-      start: "2025",
+      start: "Mar 2025",
       end: null,
       description:
         "Lead process innovation for ERC: an AI-enabled application portfolio, process redesign, the data platform and AI adoption.",
@@ -73,8 +73,8 @@ export const RESUME_DATA: ResumeData = {
       link: "https://www.novartis.com",
       badges: ["Operating Models", "C-Level Stakeholders", "Transformation Programs"],
       title: "Senior Management Consultant, Business Transformation",
-      start: "2021",
-      end: "2025",
+      start: "Dec 2021",
+      end: "Mar 2025",
       description:
         "Internal consulting on transformation programs, operating models and launches.",
       highlights: [
@@ -89,13 +89,14 @@ export const RESUME_DATA: ResumeData = {
       badges: ["Veeva CRM", "Requirements", "Roadmaps"],
       title: "Management Consultant",
       breakBefore: true,
-      start: "2020",
-      end: "2021",
+      start: "Jun 2020",
+      end: "Dec 2021",
       description:
         "Internal consulting on technology programs for commercial and medical affairs.",
       highlights: [
-        "Designed a Veeva CRM module for medical affairs and worked on a consent-management program for health care professionals.",
-        "Built roadmaps for sales and account-management systems.",
+        "Led design of the global medical-expert engagement planning module in Veeva CRM, used by medical affairs at global, regional and local levels.",
+        "Wrote roadmaps and user stories for sales-performance, sample and key-account management systems.",
+        "Worked on a consent-management program for health care professionals.",
       ],
     },
     {
@@ -103,12 +104,12 @@ export const RESUME_DATA: ResumeData = {
       link: "https://www.ey.com",
       badges: ["Data Warehouse", "Master Data", "Enterprise Architecture"],
       title: "Senior IT Consultant, IT Advisory",
-      start: "2019",
-      end: "2020",
+      start: "Oct 2019",
+      end: "May 2020",
       description: "Data warehouse development, then enterprise architecture.",
       highlights: [
         "Ran 30+ power-user interviews to shape the workflow, then developed a SQL data warehouse for financial reconciliation across a 100+ company holding.",
-        "Designed the enterprise architecture for master-data integrations.",
+        "Built 80+ data-input tables for business users and designed the enterprise architecture for master-data integrations.",
       ],
     },
     {
@@ -116,12 +117,13 @@ export const RESUME_DATA: ResumeData = {
       link: "https://www.ey.com",
       badges: ["IT Audit", "Security Risk", "IT Controls"],
       title: "Cyber Security Consultant, IT Advisory",
-      start: "2016",
-      end: "2019",
+      start: "Jul 2016",
+      end: "Sep 2019",
       description:
         "Cyber security audits and risk assessments for financial services and automotive clients.",
       highlights: [
-        "Audited 50+ applications and ran security risk assessments and IT general controls testing for banks, insurers and automotive clients (including TISAX).",
+        "Audited 50+ applications and ran security risk assessments and IT general controls testing for banks and insurers.",
+        "Assessed information security for 10+ automotive manufacturers under the TISAX framework.",
       ],
     },
   ],
