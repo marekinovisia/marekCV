@@ -1,6 +1,7 @@
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Section } from "@/components/ui/section";
 import type { RESUME_DATA } from "@/data/resume-data";
+import { WorkExperienceItem } from "./work-experience";
 
 type Education = (typeof RESUME_DATA)["education"][number];
 
@@ -37,15 +38,15 @@ function EducationItem({ education }: EducationItemProps) {
   return (
     <Card className="border-none">
       <CardHeader>
-        <div className="flex items-center justify-between gap-x-2 text-base">
-          <h3 className="font-semibold leading-none" id={schoolId}>
+        <div className="flex items-center justify-between gap-x-2 text-base print:text-sm">
+          <h3 className="font-semibold leading-none print:text-sm" id={schoolId}>
             {school}
           </h3>
           <EducationPeriod start={start} end={end} />
         </div>
       </CardHeader>
       <CardContent
-        className="mt-2 text-foreground/80 print:text-[12px]"
+        className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[12px]"
         aria-labelledby={schoolId}
       >
         {degree}
@@ -56,26 +57,32 @@ function EducationItem({ education }: EducationItemProps) {
 
 interface EducationListProps {
   education: readonly Education[];
+  coops?: (typeof RESUME_DATA)["coops"];
 }
 
 /**
  * Main education section component
  * Renders a list of education experiences
  */
-export function Education({ education }: EducationListProps) {
+export function Education({ education, coops }: EducationListProps) {
   return (
     <Section>
       <h2 className="text-xl font-bold" id="education-section">
         Education
       </h2>
       <div
-        className="space-y-4"
+        className="space-y-4 print:space-y-1"
         role="feed"
         aria-labelledby="education-section"
       >
         {education.map((item) => (
           <article key={item.school}>
             <EducationItem education={item} />
+          </article>
+        ))}
+        {coops?.map((item) => (
+          <article key={`${item.company}-${item.start}`}>
+            <WorkExperienceItem work={item} />
           </article>
         ))}
       </div>

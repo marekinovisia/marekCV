@@ -52,7 +52,7 @@ function WorkPeriod({ start, end }: WorkPeriodProps) {
       className="text-sm tabular-nums text-gray-500"
       title={`Employment period: ${start} to ${end ?? "Present"}`}
     >
-      {start} – {end ?? "Present"}
+      {start === end ? start : `${start} – ${end ?? "Present"}`}
     </div>
   );
 }
@@ -93,7 +93,7 @@ interface WorkExperienceItemProps {
  * Individual work experience card component
  * Handles responsive layout for badges (mobile/desktop)
  */
-function WorkExperienceItem({ work, continued }: WorkExperienceItemProps) {
+export function WorkExperienceItem({ work, continued }: WorkExperienceItemProps) {
   const { company, link, badges, title, start, end, description, highlights } =
     work;
 

@@ -44,6 +44,8 @@ export interface ResumeData {
     /** When true, force this entry to start on a new page when printing. */
     breakBefore?: boolean;
   }>;
+  /** University co-op placements, shown under Education in the work format. */
+  coops?: ResumeData["work"];
   skills: string[];
   projects: Array<{
     title: string;

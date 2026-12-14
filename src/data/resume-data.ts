@@ -31,18 +31,6 @@ export const RESUME_DATA: ResumeData = {
       start: "2012",
       end: "2017",
     },
-    {
-      school: "PTC · Co-op",
-      degree: "Business Analyst, Boston (enterprise SaaS).",
-      start: "2015",
-      end: "2015",
-    },
-    {
-      school: "State Street · Co-op",
-      degree: "IMS Project Support, Boston (financial services).",
-      start: "2014",
-      end: "2014",
-    },
   ],
   work: [
     {
@@ -138,6 +126,26 @@ export const RESUME_DATA: ResumeData = {
         "Established and tested IT general controls for banks and insurers across 50+ business applications, including 100+ application controls.",
         "Assessed information security for 10+ automotive manufacturers under the TISAX framework, covering change, access and operations risks.",
       ],
+    },
+  ],
+  coops: [
+    {
+      company: "PTC",
+      link: "https://www.ptc.com",
+      badges: ["Co-op", "Enterprise SaaS", "Business Analysis"],
+      title: "Business Analyst",
+      start: "2015",
+      end: "2015",
+      description: "Northeastern co-op in Boston at an enterprise software (SaaS) company.",
+    },
+    {
+      company: "State Street",
+      link: "https://www.statestreet.com",
+      badges: ["Co-op", "Financial Services", "Project Support"],
+      title: "IMS Project Support",
+      start: "2014",
+      end: "2014",
+      description: "Northeastern co-op in Boston at a global custody bank.",
     },
   ],
   skills: [

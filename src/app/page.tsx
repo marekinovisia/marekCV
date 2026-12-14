@@ -99,7 +99,7 @@ export default function ResumePage() {
               className="animate-fade-in"
               style={{ animationDelay: "225ms" }}
             >
-              <Education education={RESUME_DATA.education} />
+              <Education education={RESUME_DATA.education} coops={RESUME_DATA.coops} />
             </div>
             <div
               className="animate-fade-in"
