@@ -105,6 +105,7 @@
      of in-document padding keeps the page inset out of the content flow, so a
      couple of trailing pixels can't spill onto an extra blank page. */
   @page {
+    size: A4;
     margin: 10mm;
   }
 
