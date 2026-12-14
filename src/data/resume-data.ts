@@ -27,9 +27,21 @@ export const RESUME_DATA: ResumeData = {
     {
       school: "Northeastern University",
       degree:
-        "Bachelor of Science in Business Administration, Finance & Management Information Systems. D'Amore-McKim School of Business, ranked #19 among U.S. undergraduate business programs (Poets&Quants, 2016). Co-op program ranked #1 in the U.S. (U.S. News); co-ops at PTC and State Street.",
+        "Bachelor of Science in Business Administration, Finance & Management Information Systems. D'Amore-McKim School of Business, ranked #19 among U.S. undergraduate business programs (Poets&Quants, 2016). Co-op program ranked #1 in the U.S. (U.S. News).",
       start: "2012",
       end: "2017",
+    },
+    {
+      school: "PTC · Co-op",
+      degree: "Business Analyst, Boston (enterprise SaaS).",
+      start: "2015",
+      end: "2015",
+    },
+    {
+      school: "State Street · Co-op",
+      degree: "IMS Project Support, Boston (financial services).",
+      start: "2014",
+      end: "2014",
     },
   ],
   work: [
@@ -109,7 +121,8 @@ export const RESUME_DATA: ResumeData = {
       description: "Data warehouse development, then enterprise architecture.",
       highlights: [
         "Ran 30+ power-user interviews to shape the workflow, then developed a SQL data warehouse for financial reconciliation across a 100+ company holding.",
-        "Built 80+ data-input tables for business users and designed the enterprise architecture for master-data integrations.",
+        "Built 60+ transactional and master-data tables, plus 80+ data-input tables for business users.",
+        "Designed the enterprise architecture for master-data integrations (Microsoft MDS).",
       ],
     },
     {
@@ -122,7 +135,7 @@ export const RESUME_DATA: ResumeData = {
       description:
         "Cyber security audits and risk assessments for financial services and automotive clients.",
       highlights: [
-        "Audited 50+ applications and ran security risk assessments and IT general controls testing for banks and insurers.",
+        "Established and tested IT general controls for banks and insurers across 50+ business applications, including 100+ application controls.",
         "Assessed information security for 10+ automotive manufacturers under the TISAX framework.",
       ],
     },
