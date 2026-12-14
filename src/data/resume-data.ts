@@ -71,7 +71,7 @@ export const RESUME_DATA: ResumeData = {
       start: "2019",
       end: null,
       description:
-        "AI automation agency: AI strategy, company brains and the skills that run clients' key processes.",
+        "AI strategy, company brains and the skills that run clients' key processes.",
       highlights: [
         "Set clients' AI strategy and build their company brain, plus change management and training.",
         "Designed the company-brain method on GitHub or Google Drive: one sourced home for a company's knowledge, so AI gives answers people can trust, new hires ramp up faster and know-how stays when people leave.",
