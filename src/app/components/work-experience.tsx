@@ -117,7 +117,7 @@ export function WorkExperienceItem({ work, continued }: WorkExperienceItemProps)
       </CardHeader>
 
       <CardContent>
-        <div className="mt-2 text-xs leading-[1.5] text-foreground/80 print:mt-1 print:text-[12px] print:leading-[1.37] text-pretty">
+        <div className="mt-2 text-sm text-foreground/80 print:mt-1 print:text-[12px] print:leading-[1.37] text-pretty">
           {description && <p className="italic">{description}</p>}
           {highlights && highlights.length > 0 && (
             <ul className="list-outside list-disc pl-4">
