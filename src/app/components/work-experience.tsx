@@ -117,8 +117,8 @@ export function WorkExperienceItem({ work, continued }: WorkExperienceItemProps)
       </CardHeader>
 
       <CardContent>
-        <div className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[12px] text-pretty">
-          <p className="italic">{description}</p>
+        <div className="mt-2 text-xs leading-[1.5] text-foreground/80 print:mt-1 print:text-[12px] print:leading-[1.37] text-pretty">
+          {description && <p className="italic">{description}</p>}
           {highlights && highlights.length > 0 && (
             <ul className="list-outside list-disc pl-4">
               {highlights.map((highlight) => (
@@ -158,10 +158,8 @@ export function WorkExperience({ work }: WorkExperienceProps) {
         aria-labelledby="work-experience"
       >
         {work.map((item, index) => {
-          const continued =
-            index > 0 &&
-            work[index - 1].company === item.company &&
-            !item.breakBefore;
+          // Company name is always shown: a hidden name read as a missing label.
+          const continued = false && index > 0;
           return (
             <article
               key={`${item.company}-${item.start}`}

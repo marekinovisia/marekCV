@@ -46,7 +46,7 @@ function EducationItem({ education }: EducationItemProps) {
         </div>
       </CardHeader>
       <CardContent
-        className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[12px]"
+        className="mt-2 text-xs leading-[1.5] text-foreground/80 print:mt-1 print:text-[12px] print:leading-[1.37]"
         aria-labelledby={schoolId}
       >
         {degree}
