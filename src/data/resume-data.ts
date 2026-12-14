@@ -9,7 +9,7 @@ export const RESUME_DATA: ResumeData = {
   socialDescription:
     "I turn business problems into AI tools that teams actually use: AI transformation at Novartis and company brains through my own AI automation agency.",
   summary:
-    "I turn business problems into AI tools that teams actually use. At Novartis I lead process innovation for ERC. I own a portfolio of AI-enabled applications, lead the redesign of core HSE processes and co-lead Claude training for the entire division. Through my own AI automation agency, I set companies' AI strategy and build their company brain and the skills that run their key processes. I align with leadership on what matters most, prototype it myself in Claude, get the data right, and stay until teams use it and hit their targets.",
+    "I turn business problems into AI tools that teams actually use. At Novartis I lead process innovation for ERC. I own a portfolio of AI-enabled applications, lead the redesign of core HSE processes and co-lead Claude training for ERC with the Academy team. Through my own AI automation agency, I set companies' AI strategy and build their company brain and the skills that run their key processes. I align with leadership on what matters most, prototype it myself in Claude, get the data right, and stay until teams use it and hit their targets.",
   avatarUrl: "/marek-avatar.jpg",
   personalWebsiteUrl: "https://marek.inovisia.agency",
   contact: {
@@ -153,7 +153,7 @@ export const RESUME_DATA: ResumeData = {
       description: "",
       highlights: [
         "Ran the global IMS training platform and performance-review surveys for 150+ managers.",
-        "Re-certified 15 high-risk third-party apps; led adoption of the IMS Collaborate intranet.",
+        "Ran re-certification reviews of 15 high-risk 3rd-party apps; led IMS intranet adoption.",
       ],
     },
   ],
