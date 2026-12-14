@@ -27,7 +27,7 @@ export const RESUME_DATA: ResumeData = {
     {
       school: "Northeastern University",
       degree:
-        "Bachelor of Science in Business Administration, Finance & Management Information Systems. D'Amore-McKim School of Business, ranked #19 among U.S. undergraduate business programs (Poets&Quants, 2016). Co-op program ranked #1 in the U.S. (U.S. News).",
+        "Bachelor of Science in Business Administration, Finance & Management Information Systems. D'Amore-McKim School of Business, ranked #19 among U.S. undergraduate business programs (Poets&Quants). Co-op program ranked #1 in the U.S. (U.S. News).",
       start: "2012",
       end: "2017",
     },
@@ -62,8 +62,8 @@ export const RESUME_DATA: ResumeData = {
         "AI strategy, company brains and the skills that run clients' key processes.",
       highlights: [
         "Set clients' AI strategy and build their company brain, plus change management and training.",
-        "Designed the company-brain method on GitHub or Google Drive: one sourced home for a company's knowledge, so AI gives answers people can trust, new hires ramp up faster and know-how stays when people leave.",
-        "Building a playbook of Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), 10 already in testing, so each client rollout starts from ready-made assets, not a blank page.",
+        "Designed the company-brain method, stored on GitHub or Google Drive: one sourced home for a company's knowledge that learns over time, so AI gives answers people can trust and know-how stays when people leave.",
+        "Built a library of 20 ready-made Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), and build custom skills together with each client.",
         "Run the agency on its own stack: ~70% of recurring work is AI-automated, including client sales automation (lead generation, outreach and qualification on n8n and Claude).",
         "Branding, content, web design and social media for Prague hospitality venues.",
       ],
@@ -80,7 +80,8 @@ export const RESUME_DATA: ResumeData = {
       highlights: [
         "Ran discovery and steering committees with 60+ executive stakeholders, including country CEOs and CFOs.",
         "Designed the operating model for a 300+ person Integrated Insights team, then led org design for 500+ associates in the Gene Therapies integration into Novartis.",
-        "Delivered the digital application for Sandoz's Pharmacy EvolutiON program and led a team of 5 on content for a Novartis drug launch, managing external research vendors.",
+        "Delivered two digital applications for Sandoz's Pharmacy EvolutiON program, a stock-out monitor and a pharmacy academy, as value-added services for pharmacies working with Sandoz.",
+        "Led a team of 5 on content for a Novartis drug launch, managing external research vendors.",
       ],
     },
     {
@@ -109,8 +110,8 @@ export const RESUME_DATA: ResumeData = {
       description: "Data warehouse development, then enterprise architecture.",
       highlights: [
         "Ran 30+ power-user interviews to shape the workflow, then developed a SQL data warehouse for financial reconciliation across a 100+ company holding.",
-        "Built 60+ transactional and master-data tables and 80+ data-input tables for users.",
-        "Designed the enterprise architecture for master-data integrations, including synchronization of master-data changes in Microsoft MDS.",
+        "Managed 60+ transactional and master-data tables and built 80+ data-input tables for users.",
+        "Designed the integrations for these tables as part of the enterprise architecture, including master-data synchronization in Microsoft MDS.",
       ],
     },
     {

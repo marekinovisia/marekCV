@@ -21,11 +21,11 @@ function BadgeList({ className, badges }: BadgeListProps) {
 
   return (
     <ul
-      className={cn("inline-flex list-none gap-x-1 p-0", className)}
+      className={cn("inline-flex list-none items-center gap-x-1 p-0", className)}
       aria-label="Technologies used"
     >
       {badges.map((badge) => (
-        <li key={badge}>
+        <li key={badge} className="flex items-center">
           <Badge
             variant="secondary"
             className="align-middle text-xs print:px-1 print:py-0.5 print:text-[8px] print:leading-tight"
