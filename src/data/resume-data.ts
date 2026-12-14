@@ -61,8 +61,9 @@ export const RESUME_DATA: ResumeData = {
       description:
         "AI automation agency: AI strategy, company brains and the skills that run clients' key processes.",
       highlights: [
-        "Set AI strategy for client companies and build their company brain with ready-to-deploy skills, plus change management and training.",
-        "Designed the company-brain method on GitHub or Google Drive: function-specific knowledge bases with routing rules, so agents load only the context a task needs.",
+        "Set AI strategy for client companies and build their company brain, plus change management and training.",
+        "Designed the company-brain method on GitHub or Google Drive: one sourced home for a company's knowledge, so AI gives answers people can trust, new hires ramp up faster and know-how stays when people leave.",
+        "Built a playbook of 19 Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), 11 built and in testing, so each client rollout starts from ready-made assets, not a blank page.",
         "Run the agency on its own stack: ~70% of recurring work is AI-automated, including client sales automation (lead generation, outreach and qualification on n8n and Claude).",
         "Branding & marketing strategy, content, web design and social media for Prague hospitality venues.",
       ],
@@ -87,6 +88,7 @@ export const RESUME_DATA: ResumeData = {
       link: "https://www.novartis.com",
       badges: ["Veeva CRM", "Requirements", "Roadmaps"],
       title: "Management Consultant",
+      breakBefore: true,
       start: "2020",
       end: "2021",
       description:
