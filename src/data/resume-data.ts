@@ -27,7 +27,7 @@ export const RESUME_DATA: ResumeData = {
     {
       school: "Northeastern University",
       degree:
-        "Bachelor of Science in Business Administration, Finance & Management Information Systems (co-op program)",
+        "Bachelor of Science in Business Administration, Finance & Management Information Systems. D'Amore-McKim School of Business, ranked #19 among U.S. undergraduate business programs (Poets&Quants, 2016). Co-op program ranked #1 in the U.S. (U.S. News); co-ops at PTC and State Street.",
       start: "2012",
       end: "2017",
     },
