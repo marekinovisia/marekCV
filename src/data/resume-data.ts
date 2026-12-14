@@ -57,7 +57,7 @@ export const RESUME_DATA: ResumeData = {
       highlights: [
         "Own the product roadmap for a portfolio of AI-enabled compliance, audit and reporting applications, with governance, traceability and human oversight built in; lead a team of IT Operations specialists.",
         "Lead the redesign of core HSE processes and the selection of a new platform through an RFP, steered by a cross-functional leadership team: strategy sessions, discovery with subject-matter experts, prioritization, processes and user stories.",
-        "Lead the extraction of ERC data into a Databricks data lake: extraction design, table linking, integration patterns and logging, so new AI tools plug into clean, vendor-independent data.",
+        "Lead the extraction of ERC data into a Databricks data lake: extraction design, table linking, integration patterns and logging, so new AI tools plug into clean data that survives vendor changes.",
         "Co-lead Claude Cowork training for ERC staff with the Academy team: skills ready on day one, training sessions and change management.",
         "Designed and prototyped the Audit AI Assistant for HSE audits (AWS Bedrock, RAG).",
         "Own the HSE Power BI dashboards that site and central leadership use to track targets.",
@@ -107,7 +107,7 @@ export const RESUME_DATA: ResumeData = {
         "Internal consulting on technology programs for commercial and medical affairs.",
       highlights: [
         "Led design of the global medical-expert engagement planning module in Veeva CRM, used by medical affairs at global, regional and local levels.",
-        "Wrote roadmaps and user stories for sales-performance, sample and key-account management systems.",
+        "Wrote roadmaps and user stories for sales-performance, sample and key-account management systems under the Next Generation Engagement program.",
         "Worked on a consent-management program for health care professionals.",
       ],
     },
@@ -122,7 +122,7 @@ export const RESUME_DATA: ResumeData = {
       highlights: [
         "Ran 30+ power-user interviews to shape the workflow, then developed a SQL data warehouse for financial reconciliation across a 100+ company holding.",
         "Built 60+ transactional and master-data tables, plus 80+ data-input tables for business users.",
-        "Designed the enterprise architecture for master-data integrations (Microsoft MDS).",
+        "Designed the enterprise architecture for master-data integrations, including synchronization of master-data changes in Microsoft MDS.",
       ],
     },
     {
@@ -136,7 +136,7 @@ export const RESUME_DATA: ResumeData = {
         "Cyber security audits and risk assessments for financial services and automotive clients.",
       highlights: [
         "Established and tested IT general controls for banks and insurers across 50+ business applications, including 100+ application controls.",
-        "Assessed information security for 10+ automotive manufacturers under the TISAX framework.",
+        "Assessed information security for 10+ automotive manufacturers under the TISAX framework, covering change, access and operations risks.",
       ],
     },
   ],
