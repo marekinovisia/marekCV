@@ -124,17 +124,19 @@ interface PrintContactProps {
 function PrintContact({ contact, personalWebsiteUrl }: PrintContactProps) {
   return (
     <div className="hidden gap-x-2 font-mono text-sm text-foreground/80 print:flex print:text-[12px]">
-      {personalWebsiteUrl && (
-        <>
-          <a
-            className="underline hover:text-foreground/70"
-            href={personalWebsiteUrl}
-          >
-            {new URL(personalWebsiteUrl).hostname}
-          </a>
-          <span aria-hidden="true">/</span>
-        </>
-      )}
+      {contact.social
+        .filter((social) => social.name === "LinkedIn")
+        .map((social) => (
+          <span key={social.name} className="flex gap-x-2">
+            <a
+              className="underline hover:text-foreground/70"
+              href={social.url}
+            >
+              {social.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+            </a>
+            <span aria-hidden="true">/</span>
+          </span>
+        ))}
       {contact.email && (
         <>
           <a

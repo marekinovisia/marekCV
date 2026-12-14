@@ -52,7 +52,7 @@ function WorkPeriod({ start, end }: WorkPeriodProps) {
       className="text-sm tabular-nums text-gray-500"
       title={`Employment period: ${start} to ${end ?? "Present"}`}
     >
-      {start} - {end ?? "Present"}
+      {start} – {end ?? "Present"}
     </div>
   );
 }
@@ -85,13 +85,15 @@ function CompanyLink({ company, link }: CompanyLinkProps) {
 
 interface WorkExperienceItemProps {
   work: WorkExperience;
+  /** Same employer as the entry above: hide the repeated company name. */
+  continued?: boolean;
 }
 
 /**
  * Individual work experience card component
  * Handles responsive layout for badges (mobile/desktop)
  */
-function WorkExperienceItem({ work }: WorkExperienceItemProps) {
+function WorkExperienceItem({ work, continued }: WorkExperienceItemProps) {
   const { company, link, badges, title, start, end, description, highlights } =
     work;
 
@@ -100,7 +102,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
       <CardHeader className="print:space-y-1">
         <div className="flex items-center justify-between gap-x-2 text-base">
           <h3 className="inline-flex items-center justify-center gap-x-1 font-semibold leading-none print:text-sm">
-            <CompanyLink company={company} link={link} />
+            {!continued && <CompanyLink company={company} link={link} />}
             <BadgeList
               className="hidden gap-x-1 sm:inline-flex"
               badges={badges}
@@ -118,7 +120,7 @@ function WorkExperienceItem({ work }: WorkExperienceItemProps) {
         <div className="mt-2 text-xs text-foreground/80 print:mt-1 print:text-[12px] text-pretty">
           <p className="italic">{description}</p>
           {highlights && highlights.length > 0 && (
-            <ul className="list-inside list-disc">
+            <ul className="list-outside list-disc pl-4">
               {highlights.map((highlight) => (
                 <li key={highlight}>{highlight}</li>
               ))}
@@ -155,14 +157,20 @@ export function WorkExperience({ work }: WorkExperienceProps) {
         role="feed"
         aria-labelledby="work-experience"
       >
-        {work.map((item) => (
-          <article
-            key={`${item.company}-${item.start}`}
-            className={cn(item.breakBefore && "print:break-before-page")}
-          >
-            <WorkExperienceItem work={item} />
-          </article>
-        ))}
+        {work.map((item, index) => {
+          const continued =
+            index > 0 &&
+            work[index - 1].company === item.company &&
+            !item.breakBefore;
+          return (
+            <article
+              key={`${item.company}-${item.start}`}
+              className={cn(item.breakBefore && "print:break-before-page")}
+            >
+              <WorkExperienceItem work={item} continued={continued} />
+            </article>
+          );
+        })}
       </div>
     </Section>
   );

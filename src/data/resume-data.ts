@@ -14,7 +14,7 @@ export const RESUME_DATA: ResumeData = {
   personalWebsiteUrl: "https://marek.inovisia.agency",
   contact: {
     email: "marek.kellner@gmail.com",
-    tel: "+420777749513",
+    tel: "+420 777 749 513",
     social: [
       {
         name: "LinkedIn",
@@ -75,7 +75,7 @@ export const RESUME_DATA: ResumeData = {
       highlights: [
         "Set clients' AI strategy and build their company brain, plus change management and training.",
         "Designed the company-brain method on GitHub or Google Drive: one sourced home for a company's knowledge, so AI gives answers people can trust, new hires ramp up faster and know-how stays when people leave.",
-        "Built a playbook of 19 Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), 11 built and in testing, so each client rollout starts from ready-made assets, not a blank page.",
+        "Building a playbook of Claude skills for core business processes (strategy, proposals, meeting recaps, reviews), 10 already in testing, so each client rollout starts from ready-made assets, not a blank page.",
         "Run the agency on its own stack: ~70% of recurring work is AI-automated, including client sales automation (lead generation, outreach and qualification on n8n and Claude).",
         "Branding, content, web design and social media for Prague hospitality venues.",
       ],
